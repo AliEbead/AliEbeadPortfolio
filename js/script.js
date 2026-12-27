@@ -336,54 +336,102 @@ setTimeout(() => { sayBubble.hidden = true; }, 6000);
 // 8. الترجمة (عربي / إنجليزي)
 (() => {
   const d = {
-    "About": "نبذة عني", "Work": "أعمالي", "Game": "اللعبة", "Contact": "تواصل", "Interfaces with depth.": "واجهات ذات عمق.",
+    "About": "نبذة عني",
+    "Work": "أعمالي",
+    "Game": "اللعبة",
+    "Contact": "تواصل",
+    "Interfaces with depth.": "واجهات ذات عمق.",
     "I’m Ali Ebead, a front-end developer. I build fast, accessible websites that move with purpose.": "أنا علي عبيد، مطور واجهات أمامية. أبني مواقع سريعة وسهلة الاستخدام بحركة هادفة.",
-    "See my work": "شاهد أعمالي", "Ali Ebead": "علي عبيد",
+    "See my work": "شاهد أعمالي",
+    "Ali Ebead": "علي عبيد",
     "HTML, CSS, JavaScript, React, Bootstrap, AI tools": "HTML، CSS، JavaScript، React، Bootstrap، أدوات الذكاء الاصطناعي",
     "Design sense, developer habits": "حس التصميم وعادات المطور",
     "I turn design files into working products. I care about clear layouts, smooth motion, keyboard access and pages that load quickly on any phone.": "أحوّل التصميمات إلى منتجات تعمل. أهتم بوضوح التخطيط وسلاسة الحركة وسرعة التحميل على أي هاتف.",
-    "What I do": "ماذا أقدم", "Front-end builds": "تطوير الواجهات",
+    "What I do": "ماذا أقدم",
+    "Front-end builds": "تطوير الواجهات",
     "Responsive sites and apps in HTML, CSS, JavaScript and React.": "مواقع وتطبيقات متجاوبة باستخدام HTML و CSS و JavaScript و React.",
-    "Motion": "الحركة", "CSS and JavaScript animation": "تحريك باستخدام CSS و JavaScript",
-    "AI tools": "أدوات الذكاء الاصطناعي", "Used to speed up building": "لتسريع العمل",
-    "Accessibility": "سهولة الوصول", "Semantic HTML and keyboard support": "HTML دلالي ودعم لوحة المفاتيح",
-    "Responsive layouts and components": "تخطيطات ومكونات متجاوبة", "Selected work": "أعمال مختارة",
-    "Fajr (فجر)": "فجر", "A website that helps people overcome pornography addiction": "موقع يساعد الناس على التغلب على إدمان الإباحية",
-    "Sarab restaurant": "مطعم سراب", "Restaurant website with a food menu, offers and a contact form": "موقع مطعم بقائمة طعام وعروض ونموذج تواصل",
-    "Meet my build crew": "فريقي المساعد", "Keeps layouts lined up on every screen.": "يضبط التخطيط على كل الشاشات.",
-    "Makes animation run smoothly.": "يجعل الحركة سلسة.", "Hunts bugs before visitors find them.": "يصطاد الأخطاء قبل أن يراها الزوار.",
-    "Experiments": "تجارب", "Swipe or scroll sideways.": "اسحب أو مرّر جانبياً.",
-    "Particle text": "نص جزيئي", "Magnetic buttons": "أزرار مغناطيسية", "Page transitions": "انتقالات الصفحات", "Shader gradients": "تدرجات لونية",
-    "How I work": "طريقة عملي", "Plan": "التخطيط", "Agree on goals, content and deadlines.": "نتفق على الأهداف والمحتوى والمواعيد.",
-    "Prototype": "النموذج الأولي", "Test layout and motion in the browser early.": "نختبر التخطيط والحركة في المتصفح مبكراً.",
-    "Build and launch": "البناء والإطلاق", "Ship, check speed and accessibility, then refine.": "نطلق ثم نراجع السرعة وسهولة الوصول ونحسّن.",
-    "Tools I use": "الأدوات التي أستخدمها", "Common questions": "أسئلة شائعة",
-    "Are you open to freelance work?": "هل تقبل العمل الحر؟", "Yes. Send an email with your goal and deadline.": "نعم. أرسل هدفك والموعد النهائي.",
-    "Do you work from a design file?": "هل تعمل من ملف تصميم؟", "Yes, from a design file or a rough sketch.": "نعم، من ملف تصميم أو رسم مبدئي.",
-    "Will my site work on phones?": "هل سيعمل موقعي على الهاتف؟", "Yes. Every build is tested on small screens.": "نعم. أختبر كل موقع على الشاشات الصغيرة.",
-    "Robot battle": "معركة الجعافير",
-    "Pick": "  اختر محاري  ",
-    ",": " ، ",
-    "or": " أو ",
-    "and fight in a 3D arena.": "و قاتل في الحلبة  . ",     
-    "Play the game": "لنحارب من أجل البقاء ",
+    "Motion": "الحركة",
+    "CSS and JavaScript animation": "تحريك باستخدام CSS و JavaScript",
+    "AI tools": "أدوات الذكاء الاصطناعي",
+    "Used to speed up building": "لتسريع العمل",
+    "Accessibility": "سهولة الوصول",
+    "Semantic HTML and keyboard support": "HTML دلالي ودعم لوحة المفاتيح",
+    "Responsive layouts and components": "تخطيطات ومكونات متجاوبة",
+    "Selected work": "أعمال مختارة",
+    "Fajr (فجر)": "فجر",
+    "A website that helps people overcome pornography addiction": "موقع يساعد الناس على التغلب على إدمان الإباحية",
+    "Sarab restaurant": "مطعم سراب",
+    "Restaurant website with a food menu, offers and a contact form": "موقع مطعم بقائمة طعام وعروض ونموذج تواصل",
+    "Meet my build crew": "فريقي المساعد",
+    "Keeps layouts lined up on every screen.": "يضبط التخطيط على كل الشاشات.",
+    "Makes animation run smoothly.": "يجعل الحركة سلسة.",
+    "Hunts bugs before visitors find them.": "يصطاد الأخطاء قبل أن يراها الزوار.",
+    "Experiments": "تجارب",
+    "Swipe or scroll sideways.": "اسحب أو مرّر جانبياً.",
+    "Particle text": "نص جزيئي",
+    "Magnetic buttons": "أزرار مغناطيسية",
+    "Page transitions": "انتقالات الصفحات",
+    "Shader gradients": "تدرجات لونية",
+    "How I work": "طريقة عملي",
+    "Plan": "التخطيط",
+    "Agree on goals, content and deadlines.": "نتفق على الأهداف والمحتوى والمواعيد.",
+    "Prototype": "النموذج الأولي",
+    "Test layout and motion in the browser early.": "نختبر التخطيط والحركة في المتصفح مبكراً.",
+    "Build and launch": "البناء والإطلاق",
+    "Ship, check speed and accessibility, then refine.": "نطلق ثم نراجع السرعة وسهولة الوصول ونحسّن.",
+    "Tools I use": "الأدوات التي أستخدمها",
+    "Common questions": "أسئلة شائعة",
+    "Are you open to freelance work?": "هل تقبل العمل الحر؟",
+    "Yes. Send an email with your goal and deadline.": "نعم. أرسل هدفك والموعد النهائي.",
+    "Do you work from a design file?": "هل تعمل من ملف تصميم؟",
+    "Yes, from a design file or a rough sketch.": "نعم، من ملف تصميم أو رسم مبدئي.",
+    "Will my site work on phones?": "هل سيعمل موقعي على الهاتف؟",
+    "Yes. Every build is tested on small screens.": "نعم. أختبر كل موقع على الشاشات الصغيرة.",
+    "Robot battle": "معركة الروبوتات",
+    "Pick": "اختر",
+    "or": "أو",
+    "and fight in a 3D arena.": "وقاتل في حلبة ثلاثية الأبعاد.",
+    "Play the game": "لنحارب من أجل البقاء",
     "Let’s build something": "لنبنِ شيئاً معاً",
     "Open to freelance and full-time front-end roles. Fast replies by email or WhatsApp.": "متاح للعمل الحر والدوام الكامل كمطور واجهات أمامية. رد سريع عبر البريد أو واتساب.",
-    "Email me": "راسلني", "Chat on WhatsApp": "تواصل عبر واتساب", "Switch theme": "تغيير المظهر",
-    "Copy email address": "نسخ البريد", "Back to top": "للأعلى", "Ask": "اسأل"
+    "Email me": "راسلني",
+    "Chat on WhatsApp": "تواصل عبر واتساب",
+    "Switch theme": "تغيير المظهر",
+    "Copy email address": "نسخ البريد",
+    "Back to top": "للأعلى",
+    "Ask": "اسأل"
   };
+
   const root = document.documentElement, done = new Map(), input = document.querySelector('#ask input');
   const btn = document.createElement('button');
-  btn.type = 'button'; btn.className = 'tool'; btn.textContent = 'العربية';
+  btn.type = 'button'; btn.id = 'langBtn'; btn.className = 'tool'; btn.textContent = 'العربية';
   document.querySelector('nav').append(btn);
+
   btn.onclick = () => {
-    const ar = root.lang !== 'ar'; root.lang = ar ? 'ar' : 'en'; root.dir = ar ? 'rtl' : 'ltr';
-    btn.textContent = ar ? 'English' : 'العربية'; input.placeholder = ar ? 'اكتب سؤالك' : 'Type a question';
+    const ar = root.lang !== 'ar';
+    root.lang = ar ? 'ar' : 'en';
+    root.dir = ar ? 'rtl' : 'ltr';
+    btn.textContent = ar ? 'English' : 'العربية';
+    if (input) input.placeholder = ar ? 'اكتب سؤالك' : 'Type a question';
+
     if (ar) {
-      const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;
-      while ((n = w.nextNode())) { const k = n.nodeValue.trim(); if (Object.hasOwn(d, k)) { done.set(n, n.nodeValue); n.nodeValue = d[k]; } }
+      const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+      let n;
+      while ((n = w.nextNode())) {
+        const k = n.nodeValue.trim();
+        if (Object.hasOwn(d, k)) {
+          done.set(n, n.nodeValue);
+          n.nodeValue = d[k];
+        }
+      }
     } else {
-      done.forEach((v, n) => { n.nodeValue = v; }); done.clear();
+      done.forEach((v, n) => { n.nodeValue = v; });
+      done.clear();
+    }
+
+    if (window.botName) {
+      const buddy = document.getElementById('buddy');
+      buddy?.setAttribute('aria-label', (ar ? 'اسأل ' : 'Ask ') + window.botName);
     }
     dispatchEvent(new Event('resize'));
   };
@@ -395,10 +443,16 @@ setTimeout(() => { sayBubble.hidden = true; }, 6000);
   const put = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
   const root = document.documentElement, sections = [...document.querySelectorAll('main section')];
   const buttons = [...document.querySelectorAll('nav button')];
-  const theme = buttons.find(b => b.textContent === 'Switch theme'), lang = buttons.find(b => b.textContent === 'العربية');
+  const theme = buttons.find(b => b.textContent === 'Switch theme');
+  const lang = document.getElementById('langBtn');
+
   if (get('theme')) root.dataset.theme = get('theme');
   theme && theme.addEventListener('click', () => put('theme', root.dataset.theme));
-  if (lang) { if (get('lang') === 'ar') lang.click(); lang.addEventListener('click', () => put('lang', root.lang)); }
+  if (lang) {
+    if (get('lang') === 'ar') lang.click();
+    lang.addEventListener('click', () => put('lang', root.lang));
+  }
+
   const saved = Number(get('section'));
   if (!location.hash && saved > 0 && sections[saved]) {
     history.scrollRestoration = 'manual';
@@ -414,26 +468,61 @@ setTimeout(() => { sayBubble.hidden = true; }, 6000);
   }, { passive: true });
 })();
 
-// 10. اختيار الروبوت من قسم الفريق
+// 10. اختيار الروبوت + الاحتفاظ بالفائز من المعركة بعد الريفرش
 (() => {
-  const cards = [...document.querySelectorAll('.crew>div')], buddy = document.getElementById('buddy'), bubble = document.getElementById('say');
+  const cards = [...document.querySelectorAll('.crew>div')];
+  const buddy = document.getElementById('buddy');
+  const bubble = document.getElementById('say');
+  if (!cards.length || !buddy) return;
+
   let timer;
   const pick = (card, announce) => {
-    const name = card.querySelector('h3').textContent, ar = document.documentElement.lang === 'ar';
+    const name = card.querySelector('h3').textContent;
+    const ar = document.documentElement.lang === 'ar';
     window.botName = name;
     buddy.querySelector('svg')?.remove();
     buddy.insertAdjacentHTML('afterbegin', bot(card.dataset.bot));
     buddy.setAttribute('aria-label', (ar ? 'اسأل ' : 'Ask ') + name);
     cards.forEach(c => c.setAttribute('aria-pressed', c === card));
-    if (announce) {
+    if (announce && bubble) {
       bubble.textContent = ar ? 'أهلاً، أنا ' + name + '. اضغط عليّ!' : 'Hi, I’m ' + name + '. Tap me!';
-      bubble.hidden = false; clearTimeout(timer); timer = setTimeout(() => { bubble.hidden = true; }, 4000);
+      bubble.hidden = false;
+      clearTimeout(timer);
+      timer = setTimeout(() => { bubble.hidden = true; }, 4000);
     }
   };
+
+  const getWinnerIndex = () => {
+    try {
+      const raw = localStorage.getItem('winner');
+      if (raw === null) return null;
+      const idx = Number(raw);
+      return Number.isInteger(idx) && idx >= 0 && idx < cards.length ? idx : null;
+    } catch {
+      return null;
+    }
+  };
+
   cards.forEach(c => {
-    c.tabIndex = 0; c.setAttribute('role', 'button');
+    c.tabIndex = 0;
+    c.setAttribute('role', 'button');
     c.onclick = () => pick(c, true);
-    c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); pick(c, true); } };
+    c.onkeydown = e => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        pick(c, true);
+      }
+    };
   });
-  pick(cards[0]);
+
+  const applyWinner = announce => {
+    const idx = getWinnerIndex();
+    pick(cards[idx ?? 0], Boolean(announce && idx !== null));
+  };
+
+  applyWinner(false);
+  addEventListener('pageshow', () => applyWinner(false));
+  addEventListener('storage', e => {
+    if (e.key === 'winner') applyWinner(true);
+  });
 })();

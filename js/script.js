@@ -336,7 +336,7 @@ setTimeout(() => { sayBubble.hidden = true; }, 6000);
 // 8. الترجمة (عربي / إنجليزي)
 (() => {
   const d = {
-    "About": "نبذة عني", "Work": "أعمالي", "Contact": "تواصل", "Interfaces with depth.": "واجهات ذات عمق.",
+    "About": "نبذة عني", "Work": "أعمالي", "Game": "اللعبة", "Contact": "تواصل", "Interfaces with depth.": "واجهات ذات عمق.",
     "I’m Ali Ebead, a front-end developer. I build fast, accessible websites that move with purpose.": "أنا علي عبيد، مطور واجهات أمامية. أبني مواقع سريعة وسهلة الاستخدام بحركة هادفة.",
     "See my work": "شاهد أعمالي", "Ali Ebead": "علي عبيد",
     "HTML, CSS, JavaScript, React, Bootstrap, AI tools": "HTML، CSS، JavaScript، React، Bootstrap، أدوات الذكاء الاصطناعي",
@@ -361,6 +361,12 @@ setTimeout(() => { sayBubble.hidden = true; }, 6000);
     "Are you open to freelance work?": "هل تقبل العمل الحر؟", "Yes. Send an email with your goal and deadline.": "نعم. أرسل هدفك والموعد النهائي.",
     "Do you work from a design file?": "هل تعمل من ملف تصميم؟", "Yes, from a design file or a rough sketch.": "نعم، من ملف تصميم أو رسم مبدئي.",
     "Will my site work on phones?": "هل سيعمل موقعي على الهاتف؟", "Yes. Every build is tested on small screens.": "نعم. أختبر كل موقع على الشاشات الصغيرة.",
+    "Robot battle": "معركة الجعافير",
+    "Pick": "  اختر محاري  ",
+    ",": " ، ",
+    "or": " أو ",
+    "and fight in a 3D arena.": "و قاتل في الحلبة  . ",     
+    "Play the game": "لنحارب من أجل البقاء ",
     "Let’s build something": "لنبنِ شيئاً معاً",
     "Open to freelance and full-time front-end roles. Fast replies by email or WhatsApp.": "متاح للعمل الحر والدوام الكامل كمطور واجهات أمامية. رد سريع عبر البريد أو واتساب.",
     "Email me": "راسلني", "Chat on WhatsApp": "تواصل عبر واتساب", "Switch theme": "تغيير المظهر",
